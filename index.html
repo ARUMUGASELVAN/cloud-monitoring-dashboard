@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Monitoring Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cloud Monitoring Dashboard</h1>
+        <p>Local Monitoring Simulation | Demo Data</p>
+    </header>
+
+    <main>
+        <section class="cards">
+            <div class="card">
+                <h3>CPU Usage</h3>
+                <p id="cpu">65%</p>
+            </div>
+            <div class="card">
+                <h3>Memory Usage</h3>
+                <p id="memory">72%</p>
+            </div>
+            <div class="card">
+                <h3>Disk Usage</h3>
+                <p id="disk">48%</p>
+            </div>
+            <div class="card">
+                <h3>System Status</h3>
+                <p id="status">Healthy</p>
+            </div>
+        </section>
+
+        <section class="logs">
+            <h2>Monitoring Alerts</h2>
+            <p>ERROR: Application CPU usage is high</p>
+            <p>INFO: Monitoring simulation is running</p>
+            <p>WARNING: High resource usage detected</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
